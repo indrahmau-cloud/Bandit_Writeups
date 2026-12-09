@@ -5,7 +5,7 @@
 
 <img src="https://img.shields.io/badge/Platform-OverTheWire-0d1117?style=for-the-badge&logo=linux&logoColor=00ff9c" alt="OverTheWire" />
 <img src="https://img.shields.io/badge/Wargame-Bandit%200--33-161b22?style=for-the-badge&logo=gnubash&logoColor=58a6ff" alt="Bandit 0-33" />
-<img src="https://img.shields.io/badge/Theme-Dark-090c10?style=for-the-badge&color=1f2428" alt="Dark Theme" />
+
 
 <br />
 
