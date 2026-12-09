@@ -27,3 +27,10 @@ Step-by-step walkthroughs, commands, and troubleshooting notes for **OverTheWire
 ```bash
 ssh bandit<LEVEL>@bandit.labs.overthewire.org -p 2220
 ```
+## Screenshots
+
+### Terminal & Proof-of-Completion Captures
+
+![Screenshot 40](Screenshot%20(40).png)
+
+![Screenshot 2026-12-09 193513](Screenshot%202026-12-09%20193513.png)
