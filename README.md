@@ -1,6 +1,4 @@
 
-# OverTheWire: Bandit Writeups (Levels 0–33)
-
 <div align="center">
 
 # OverTheWire: Bandit Writeups (Levels 0–33)
