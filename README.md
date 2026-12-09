@@ -1,6 +1,20 @@
 
 # OverTheWire: Bandit Writeups (Levels 0–33)
 
+<div align="center">
+
+# OverTheWire: Bandit Writeups (Levels 0–33)
+
+<img src="https://img.shields.io/badge/Platform-OverTheWire-0d1117?style=for-the-badge&logo=linux&logoColor=00ff9c" alt="OverTheWire" />
+<img src="https://img.shields.io/badge/Wargame-Bandit%200--33-161b22?style=for-the-badge&logo=gnubash&logoColor=58a6ff" alt="Bandit 0-33" />
+<img src="https://img.shields.io/badge/Theme-Dark-090c10?style=for-the-badge&color=1f2428" alt="Dark Theme" />
+
+<br />
+
+`Step-by-step walkthroughs • Linux CLI • Networking & TLS • Cron & Setuid • Git Internals`
+
+</div>
+
 Step-by-step walkthroughs, commands, and troubleshooting notes for **OverTheWire Bandit Levels 0–33**, covering Linux CLI basics, permissions, networking, TLS, cron jobs, shell escapes, and Git internals.
 
 👉 **[Read the Complete Writeups (`OTW_bandit.md`)](./OTW_bandit.md)**
