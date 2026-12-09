@@ -1,0 +1,36 @@
+Over the wire passwords:
+
+L0 --> L1 : 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
+L1 --> L2 : PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
+L2 --> L3 : 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
+L3 --> L4 : xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+L4 --> L5 : 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+L5 --> L6 : pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
+L6 --> L7 : Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
+L7 --> L8 : VR1ljMayciFxbnUokuQmJFw6QC9VKtub
+L8 --> L9 : EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
+L9 --> L10: B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
+L10--> L11: pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
+L11--> L12: GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
+L12--> L13: qQYQiHOBPR8zR61qxYqX45quvihF2uzk  (Hint == unzip and bzip upto data 9)
+L13--> L14: aaWecNkG4FhxJQxz07uiwzVP6bJiYS65
+L14--> L15: pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
+L15--> L16: kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
+L16--> L17: pWXMAZoxGC8JmDMfmT5MGEsobMM3vnj2
+L17--> L18: OQxXZjELndr90zuhOTDYBEomI0SZITXI
+L18--> L19: KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI
+L19--> L20: 4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA
+L20--> L21: bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY
+L21--> L22:RYVux2rHEm9tiXHmLFzuR7Vhx6AZQMEz
+L22--> L23:gKXDTAXnIz3OBxiPjRZ2uqutUlPZrBsw
+L23--> L24:hVQMk3lJNsmQ7VF3ubyrNNBom7BOgVXv
+L24--> L25:SoHfqMOEqIX2IYKVciZxvgpR9a2Djx4P
+L25--> L26:j+Hdv2ELQhT22BkprMNDjybZDAkw1zeBJ    
+L26--> L27:STJLJBRRphMxKB392CT4iOr5CbzPU9ER
+L27--> L28:y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ
+L28--> L29:Em7eGtqaMySwNFjCpwzzHhLhospOcdt0
+L29--> L30:jq9Dfg2rXsfYsWMgFuKlXhphjdH7USgX
+L30--> L31:82NkymblpGBYmIXG6ZQ8YldBYstHpfUf
+L31--> L32:pWuj5jBQ6IgV0NXwiH6g1pXRF8S1YvbT 
+L32--> L33:4P2CyPOwPGLe94RdD9Uo2FxFwvnFswM
+L33--> L34: level 34 does not exist yet.
